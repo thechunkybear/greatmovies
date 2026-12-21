@@ -752,6 +752,11 @@
       "logo": "/emSd1j9jOjNzUA2iTKk8qRSvcjs.png"
     },
     {
+      "id": 185,
+      "name": "Screambox",
+      "logo": "/vIuIxYABXpSedmm3amXrNChpBb4.png"
+    },
+    {
       "id": 202,
       "name": "Screambox Amazon Channel",
       "logo": "/zRn4rBGPYDeZvTeZEBySDdqHzS8.png"
@@ -897,6 +902,11 @@
       "logo": "/eP8ouMk5uIDebPWNto76rNstMqE.png"
     },
     {
+      "id": 457,
+      "name": "VIX ",
+      "logo": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
+    },
+    {
       "id": 1866,
       "name": "ViX Premium Amazon Channel",
       "logo": "/dZn7SR1rarhMVKnO0OXCAvMjbcv.png"
@@ -942,5 +952,5 @@
       "designationLabel": "Great Movie"
     }
   ],
-  "generatedAt": "2026-12-14T21:03:11.022Z"
+  "generatedAt": "2026-12-21T11:54:24.026Z"
 }
